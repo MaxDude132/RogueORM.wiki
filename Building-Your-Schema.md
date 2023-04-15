@@ -3,7 +3,7 @@ Much like Django and most ORMs, RogueORM makes use of Models to define database 
 
 Here is a simple example of a basic model definition:
 
-    from rogue.models import Model 
+    from rogue.models import Field, Model 
     
     class User(Model):
         username: Field[str](max_char=50)
