@@ -2,6 +2,7 @@
 Much like Django and most ORMs, RogueORM makes use of Models to define database tables and fields. These Models are defined by inheriting from `rogue.models.model`. Fields are defined by using `rogue.models.Field` as the type, with the python type that will be used in square brackets.
 
 Here is a simple example of a basic model definition:
+
     from rogue.models import Model 
     
     class User(Model):
